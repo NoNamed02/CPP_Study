@@ -1,0 +1,15 @@
+#include <iostream>
+
+private void Minus(const int x, const int y)
+{
+	std::cout << "x - y = " << x - y << std::endl;
+}
+
+int main()
+{
+	Minus(6, 3);
+
+	std::cout << "2 - 1 = " << Minus(2, 1) << std::endl;
+
+	return 0;
+}
